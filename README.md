@@ -15,7 +15,7 @@ Hands-on projects, exercises, and code written while completing **Flutter & Dart
 ## Certificate of Completion
 
 <div align="center">
-  <a href="https://www.udemy.com/certificate/UC-e6b27a3e-779b-4305-bae9-ad40498399b5/" target="_blank">
+  <a href="http://ude.my/UC-e6b27a3e-779b-4305-bae9-ad40498399b5" target="_blank">
     <img src="./assets/certificate.jpg" alt="Udemy Flutter & Dart Certificate of Completion" width="700" />
   </a>
 </div>
