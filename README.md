@@ -33,7 +33,6 @@ Hands-on projects, exercises, and code written while completing **Flutter & Dart
 | Project | Folder | Key Concepts Practiced |
 | :--- | :--- | :--- |
 | **Roll Dice App** | `./roll_dice` | Dart basics, Stateless/Stateful widgets, styling, assets |
-| **Quiz App** | `./quiz_app` | Conditional rendering, lifting state up, lists & maps |
 | **Expense Tracker** | `./expense_tracker` | Theming, Dark Mode, responsive & adaptive UI, modals |
 | **Meals App** | `./meals_app` | Multi-screen navigation, tabs, drawer, animations, Riverpod |
 | **Shopping List App** | `./shopping_list` | Forms, input validation, HTTP requests, REST APIs |
@@ -73,4 +72,4 @@ flutter run
 
 ## Author
 
-**rahhaoui aymane** — [GitHub (@aymanoxrh)](https://github.com/aymanoxrh)
+**aymane rahhaoui** — [GitHub (@aymanoxrh)](https://github.com/aymanoxrh)
